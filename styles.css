@@ -447,6 +447,119 @@ a { color: inherit; text-decoration: none; }
     color: var(--ink-soft);
 }
 
+/* ============ EXPERIENCE GAP (skill upgrade period) ============ */
+.exp-gap {
+    display: flex;
+    align-items: stretch;
+    gap: 24px;
+    margin: 24px 0;
+    padding: 0 12px;
+}
+
+.exp-gap-line {
+    width: 2px;
+    background: repeating-linear-gradient(
+        to bottom,
+        var(--line) 0,
+        var(--line) 6px,
+        transparent 6px,
+        transparent 12px
+    );
+    flex-shrink: 0;
+    margin-left: 24px;
+}
+
+.exp-gap-content {
+    padding: 16px 0;
+    flex: 1;
+}
+
+.exp-gap-label {
+    display: block;
+    font-family: var(--mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--accent);
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.exp-gap-content p {
+    color: var(--ink-soft);
+    font-size: 14.5px;
+    line-height: 1.6;
+    max-width: 680px;
+}
+
+/* ============ EDUCATION ============ */
+.edu-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.edu-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 28px 32px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    flex-wrap: wrap;
+    gap: 16px;
+    transition: border-color 0.25s, transform 0.25s;
+}
+
+.edu-card:hover {
+    border-color: var(--ink);
+    transform: translateY(-2px);
+}
+
+.edu-main { flex: 1; min-width: 240px; }
+
+.edu-degree {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 4px;
+    line-height: 1.3;
+}
+
+.edu-school {
+    color: var(--accent);
+    font-weight: 500;
+    font-size: 14.5px;
+    margin-bottom: 8px;
+}
+
+.edu-meta {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--ink-soft);
+}
+
+.edu-time {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.edu-duration {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--ink);
+    font-weight: 500;
+}
+
+.edu-location {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--ink-mute);
+}
+
 /* ============ PROJECTS ============ */
 .projects-grid {
     display: grid;
@@ -681,6 +794,13 @@ a { color: inherit; text-decoration: none; }
     .exp-time { text-align: left; }
     .exp-body { padding: 24px; }
     .exp-role { font-size: 22px; }
+
+    .exp-gap { padding: 0; }
+    .exp-gap-line { margin-left: 12px; }
+
+    .edu-card { padding: 24px; }
+    .edu-time { text-align: left; }
+    .edu-degree { font-size: 19px; }
 
     .projects-grid { grid-template-columns: 1fr; }
     .project-featured { grid-column: span 1; }
